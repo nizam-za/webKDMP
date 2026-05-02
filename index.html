@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Koperasi Desa Merah Putih | Ekonomi Kerakyatan</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="navbar">
+                <div class="logo">
+                    <div class="logo-container">
+                        <img class="logo-img" src="logokdmp.png" alt="Logo Koperasi">
+                    </div>
+                    <div class="logo-text">
+                        <h1>KoperasiDesa <span>MerahPutih</span></h1>
+                        <p>Ekonomi Kerakyatan • Gotong Royong</p>
+                    </div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Beranda</a></li>
+                    <li><a href="#tujuan">Tujuan</a></li>
+                    <li><a href="#layanan">Layanan</a></li>
+                    <li><a href="#modal">Modal</a></li>
+                    <li><a href="#info">Info</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-text">
+                    <div class="badge">
+                        <i class="fas fa-flag-checkered"></i> Program Strategis Nasional 2025
+                    </div>
+                    <h2>Koperasi Desa Merah Putih<br> Pilar Ekonomi Kerakyatan</h2>
+                    <p>Lebih dari 80.000 koperasi desa di seluruh Indonesia untuk mewujudkan kemandirian pangan, stabilitas harga, dan kesejahteraan rakyat.</p>
+                    <div class="hero-stats">
+                        <div class="stat"><i class="fas fa-building"></i> 80.000+ Target Unit</div>
+                        <div class="stat"><i class="fas fa-users"></i> 18 Juta Anggota Potensial</div>
+                        <div class="stat"><i class="fas fa-chart-line"></i> Bunga Lunak 6%</div>
+                    </div>
+                    <div class="btn-group">
+                        <button class="btn btn-primary" id="showFormBtnHero"><i class="fas fa-arrow-right"></i> Gabung Sekarang</button>
+                        <a href="#layanan" class="btn btn-outline"><i class="fas fa-store"></i> Layanan Koperasi</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-logo">
+                        <img class="hero-logo-img" src="logokdmp.png" alt="Logo Koperasi Desa Merah Putih">
+                    </div>
+                    <div class="logo-caption">
+                        <i class="fas fa-info-circle"></i> Logo resmi Koperasi Desa Merah Putih
+                    </div>
+                </div>
+            </div>
+            
+            <!-- FORMULIR PENDAFTARAN (tersembunyi) yang akan tampil saat klik tombol daftar -->
+            <div class="container pendaftaran-wrapper">
+                <div id="pendaftaranBox" class="pendaftaran-box">
+                    <div class="pendaftaran-header">
+                        <i class="fas fa-user-edit"></i>
+                        <h3>Formulir Keanggotaan</h3>
+                        <button type="button" id="closeFormBtn" class="close-form-btn"><i class="fas fa-times"></i></button>
+                    </div>
+                    <form id="registrationForm" class="form-pendaftaran">
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label><i class="fas fa-user"></i> Nama Lengkap *</label>
+                                <input type="text" id="nama" placeholder="Contoh: Siti Rahayu" required>
+                            </div>
+                            <div class="input-group">
+                                <label><i class="fas fa-phone-alt"></i> Nomor HP *</label>
+                                <input type="tel" id="telepon" placeholder="0812-3456-7890" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label><i class="fas fa-envelope"></i> Email (opsional)</label>
+                                <input type="email" id="email" placeholder="rahayu@desa.id">
+                            </div>
+                            <div class="input-group">
+                                <label><i class="fas fa-map-marker-alt"></i> Desa / Kecamatan *</label>
+                                <input type="text" id="desa" placeholder="Desa Sukamakmur" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label><i class="fas fa-briefcase"></i> Pekerjaan Utama</label>
+                                <select id="pekerjaan">
+                                    <option value="Petani">Petani</option>
+                                    <option value="Nelayan">Nelayan</option>
+                                    <option value="UMKM/Pengrajin">UMKM/Pengrajin</option>
+                                    <option value="Buruh Tani">Buruh Tani</option>
+                                    <option value="Lainnya">Lainnya</option>
+                                </select>
+                            </div>
+                            <div class="input-group">
+                                <label><i class="fas fa-hand-holding-usd"></i> Simpanan Pokok (Rp)</label>
+                                <select id="simpanan">
+                                    <option value="50000">Rp 50.000 (Minimal)</option>
+                                    <option value="100000">Rp 100.000</option>
+                                    <option value="250000">Rp 250.000</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label><i class="fas fa-comment"></i> Catatan / Keperluan (opsional)</label>
+                            <textarea rows="2" id="catatan" placeholder="Misal: ingin akses modal atau gabung unit simpan pinjam..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-daftar"><i class="fas fa-paper-plane"></i> Kirim Pendaftaran</button>
+                        <div id="formAlert" class="alert-message"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tujuan Section -->
+        <section id="tujuan">
+            <div class="container">
+                <h2 class="section-title">🎯 Mengapa Kopdes Merah Putih?</h2>
+                <p class="section-sub">Mendorong transformasi ekonomi desa secara berkeadilan, menciptakan ekosistem mandiri dari desa.</p>
+                <div class="grid-tujuan">
+                    <div class="card-tujuan"><i class="fas fa-wheat-alt"></i><h3>Ketahanan Pangan</h3><p>Mengurangi ketergantungan impor dan mendukung lumbung pangan desa mandiri.</p></div>
+                    <div class="card-tujuan"><i class="fas fa-hand-holding-usd"></i><h3>Memutus Rantai Tengkulak</h3><p>Koperasi membeli langsung hasil petani & nelayan dengan harga stabil.</p></div>
+                    <div class="card-tujuan"><i class="fas fa-coins"></i><h3>Akses Modal Murah</h3><p>Pinjaman lunak hingga 3 Milyar untuk UMKM desa tanpa agunan berat.</p></div>
+                    <div class="card-tujuan"><i class="fas fa-briefcase"></i><h3>Lapangan Kerja Baru</h3><p>Setiap koperasi menyerap minimal 18 tenaga kerja lokal.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Layanan Section -->
+        <section id="layanan" style="background-color: #fcf7f2;">
+            <div class="container">
+                <h2 class="section-title">🏪 Layanan Koperasi Satu Atap</h2>
+                <p class="section-sub">Koperasi Desa Merah Putih hadir dengan berbagai unit usaha untuk memenuhi kebutuhan warga desa.</p>
+                <div class="layanan-grid">
+                    <div class="layanan-item"><i class="fas fa-shopping-basket"></i><h4>Toko Sembako Murah</h4><p>Pangan pokok harga bersaing, subsidi silang untuk warga miskin.</p></div>
+                    <div class="layanan-item"><i class="fas fa-notes-medical"></i><h4>Apotek & Klinik Desa</h4><p>Layanan kesehatan primer dan obat-obatan dengan harga terjangkau.</p></div>
+                    <div class="layanan-item"><i class="fas fa-hand-holding-usd"></i><h4>Simpan Pinjam</h4><p>Bunga rendah 0,5% per bulan, membantu petani dan pengrajin.</p></div>
+                    <div class="layanan-item"><i class="fas fa-temperature-low"></i><h4>Cold Storage</h4><p>Gudang pendingin untuk ikan, sayur, dan buah-buahan segar.</p></div>
+                    <div class="layanan-item"><i class="fas fa-truck"></i><h4>Logistik Desa</h4><p>Distribusi hasil bumi ke kota, mengurangi biaya antar.</p></div>
+                    <div class="layanan-item"><i class="fas fa-charging-station"></i><h4>Energi Terbarukan</h4><p>Pembangkit listrik desa & biogas dari limbah pertanian.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal Section -->
+        <section id="modal" class="aset-bg">
+            <div class="container">
+                <h2 class="section-title">💰 Sumber Permodalan Kuat</h2>
+                <p class="section-sub">Dukungan penuh dari Pemerintah & Perbankan untuk menghidupkan koperasi desa.</p>
+                <div class="modal-showcase">
+                    <div class="modal-card"><i class="fas fa-university"></i><h4>Bank Himbara</h4><div class="nominal">Pinjaman hingga Rp3 Milyar</div><small>tenor 6 tahun, bunga lunak</small></div>
+                    <div class="modal-card"><i class="fas fa-landmark"></i><h4>APBN/APBD</h4><div class="nominal">Dana Pendampingan</div><small>pelatihan & legalitas</small></div>
+                    <div class="modal-card"><i class="fas fa-tree"></i><h4>Dana Desa</h4><div class="nominal">APBDes 20-30%</div><small>untuk sarana & operasional awal</small></div>
+                    <div class="modal-card"><i class="fas fa-hand-sparkles"></i><h4>CSR & Swadaya</h4><div class="nominal">Hibah & Gotong Royong</div><small>penguatan kelembagaan</small></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Info Section -->
+        <section id="info">
+            <div class="container">
+                <h2 class="section-title">📜 Landasan & Target Realistis</h2>
+                <p class="section-sub">Program Koperasi Merah Putih berdasarkan Inpres No 9 Tahun 2025.</p>
+                <div class="info-table">
+                    <div class="info-row"><div class="info-label">📌 Instruksi Presiden</div><div class="info-desc">Inpres Nomor 9 Tahun 2025 tentang Percepatan Pembentukan Koperasi di Seluruh Desa/Kelurahan.</div></div>
+                    <div class="info-row"><div class="info-label">🎯 Target Wilayah</div><div class="info-desc">81.000 koperasi tersebar di 75.000+ desa + kelurahan di 38 provinsi.</div></div>
+                    <div class="info-row"><div class="info-label">👥 Sasaran Anggota Prioritas</div><div class="info-desc">Petani, nelayan, UMKM, dan 18 juta penerima bansos (PKH, BPNT).</div></div>
+                    <div class="info-row"><div class="info-label">🏦 Bentuk Fisik Koperasi</div><div class="info-desc">Bangunan toko modern + gudang/ruang layanan yang terintegrasi dengan balai desa.</div></div>
+                    <div class="info-row"><div class="info-label">⚡ Target Waktu</div><div class="info-desc">Pembentukan massal tahap I pada 2025-2026, koperasi aktif minimal 80% di akhir 2026.</div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <div class="container">
+            <div class="cta">
+                <i class="fas fa-hand-peace" style="font-size: 3rem;"></i>
+                <h3>Bangun desa, majukan Indonesia</h3>
+                <p>Menjadi anggota Koperasi Merah Putih adalah langkah nyata menuju kedaulatan ekonomi rakyat.</p>
+                <button class="btn btn-outline" id="showFormBtnCTA"><i class="fas fa-user-plus"></i> Daftar Jadi Anggota</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p><i class="fas fa-copyright"></i> 2025 Koperasi Desa Merah Putih - Gerakan Ekonomi Kerakyatan</p>
+            <p>Dicanangkan oleh Pemerintah Republik Indonesia | Inpres No.9/2025</p>
+            <p style="margin-top: 16px;"><i class="fas fa-envelope"></i> info@kopdesmerahputih.go.id | <i class="fas fa-phone-alt"></i> 1500-456</p>
+            <p style="font-size: 0.8rem; margin-top: 22px;"><i class="fab fa-twitter"></i> <i class="fab fa-facebook"></i> <i class="fab fa-instagram"></i> <i class="fab fa-youtube"></i><br>#DesaMaju #IndonesiaTangguh #KoperasiMerahPutih</p>
+        </div>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
